@@ -10,18 +10,18 @@ pairwise judging.
 
 ## Output
 
-The program writes a single line of 120 characters. Before
+The program writes a single line of 125 characters. Before
 writing, it checks the text is non-empty, at most 160 characters,
 one line, free of leading or trailing whitespace, and mentions
 stopping between floors, and refuses to write otherwise.
 
 ## Why this line
 
-A button grudge: the sticky 7 button and the juice incident give
-this machine a specific history, and the closing choice -
-apologize or dry - lands the punchline in the back half. It tied
-for top across two rounds of three independent shuffled scorings
-and beat the saturated generic rivals in every round.
+A passenger grudge: the dog on 9 learned to press the button
+with his nose, and the closing refusal - I do not take orders
+from a dog - lands the punchline in the back half. The first
+version (sticky 7 button) measured 30.19th in blind round 1;
+this version beat it 3/3 in direct pairwise scorings.
 
 ## Run it
 

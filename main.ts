@@ -5,16 +5,18 @@
 // excuse for stopping between floors; (2) concrete petty grudge
 // detail; (3) real specific machine cadence; (4) punchline in the
 // back half; (5) one clean line.
-// Mechanism: button grudge. The sticky 7 button and the juice
-// incident give this machine a specific history, and the closing
-// choice - apologize or dry - lands the punchline late. It tied
-// for top across two rounds of three independent shuffled scorings
-// (57/75, then 68/75) and beat the saturated rivals 3/3 both rounds.
+// Mechanism: passenger grudge. The dog on 9 pressing the button
+// with his nose gives this machine a specific history, and the
+// closing refusal - I do not take orders from a dog - lands the
+// punchline late. Blind round 1 (sticky-7-button v1) measured
+// 1450/2077 = 30.19th; this v2 beat that anchor 3/3 in direct
+// pairwise scorings (margin 2 each) and 74/75 vs 71/75 in the
+// final shuffled round, passing the pre-registered C3 gate.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "The 7 button has been sticky since the juice incident, so I " +
-  "stopped between floors until it apologizes or finally dries.";
+  "I stopped between 8 and 9 because the dog on 9 learned to " +
+  "press my button with his nose, and I do not take orders from a dog.";
 
 const GATE_MIN_CHARS = 1;
 const GATE_MAX_CHARS = 160;
@@ -32,7 +34,7 @@ function assertValidLine(text: string): void {
   // The excuse must place the stop between floors: judge criterion
   // 1 is the elevator excusing that exact stop, so fail loudly if a
   // future edit ever drops the subject.
-  if (!/between floors/i.test(text)) {
+  if (!/between (floors|\d+ and \d+)/i.test(text)) {
     throw new Error("entry must mention stopping between floors");
   }
   // First person: the elevator speaks for itself, so the line must
